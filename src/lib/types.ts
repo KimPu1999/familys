@@ -1,0 +1,11 @@
+export type FamilyMember = { id: string; name: string; role: string; generation: number; bio: string; initials: string; accent: string };
+export type FamilyRelationship = { from: string; to: string; type: "parent" | "partner" | "sibling" };
+export type GalleryImage = { id: string; title: string; alt: string; src: string; year: string; location: string };
+export type FamilyEvent = { id: string; title: string; date: string; description: string; type: string };
+export type JournalEntry = { id: string; title: string; excerpt: string; date: string; category: string };
+export type FamilyMemory = { id: string; title: string; excerpt: string; author: string; date: string };
+export type FamilyGeneration = { id: string; label: string; members: FamilyMember[] };
+export type Family = { id: string; name: string; description: string; generations: FamilyGeneration[] };
+export type FamilyAdventure = { id: string; title: string; location: string; year: string; excerpt: string };
+export type FamilyTradition = { id: string; title: string; description: string; season: string };
+export type GalleryAlbum = { id: string; title: string; cover: string; count: number };
