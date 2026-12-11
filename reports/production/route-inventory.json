@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T14:23:11.678Z",
-  "routeCount": 78,
+  "generatedAt": "2026-12-11T14:51:43.688Z",
+  "routeCount": 91,
   "routes": [
     {
       "url": "/about",
@@ -75,6 +75,26 @@
     {
       "url": "/adventures/wishlist",
       "source": "src/app/adventures/wishlist/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/dashboard/customize",
+      "source": "src/app/dashboard/customize/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/dashboard/overview",
+      "source": "src/app/dashboard/overview/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/dashboard",
+      "source": "src/app/dashboard/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/dashboard/statistics",
+      "source": "src/app/dashboard/statistics/page.tsx",
       "generated": true
     },
     {
@@ -390,6 +410,51 @@
     {
       "url": "/settings/typography",
       "source": "src/app/settings/typography/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/bookmarks",
+      "source": "src/app/workspace/bookmarks/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/collections",
+      "source": "src/app/workspace/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/favorites",
+      "source": "src/app/workspace/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/notes",
+      "source": "src/app/workspace/notes/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace",
+      "source": "src/app/workspace/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/quick-links",
+      "source": "src/app/workspace/quick-links/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/reading",
+      "source": "src/app/workspace/reading/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/recent",
+      "source": "src/app/workspace/recent/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/settings",
+      "source": "src/app/workspace/settings/page.tsx",
       "generated": true
     }
   ],

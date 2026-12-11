@@ -1,0 +1,6 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { BiographyCard } from "@/components/biography";
+import { publishedBiographies } from "@/lib/biography";
+export default function BiographyFavoritesPage() { const [ids, setIds] = useState<string[]>([]); useEffect(() => { try { const value = JSON.parse(localStorage.getItem("family-biography-favorites-v1") || "[]"); if (Array.isArray(value)) setIds(value); } catch {} }, []); const items = publishedBiographies.filter((biography) => ids.includes(biography.id)); return <div className="container-site py-16"><div className="eyebrow">Saved on this browser</div><h1 className="display mt-3 text-6xl sm:text-8xl">Favorite biographies.</h1><p className="mt-5 max-w-2xl text-lg leading-8 text-[var(--muted)]">Favorites are local browser preferences and are not published or synchronized.</p>{items.length ? <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{items.map((biography) => <BiographyCard biography={biography} key={biography.id}/>)}</div> : <div className="mt-12 rounded-3xl border border-[var(--border)] p-10 text-center"><p className="text-[var(--muted)]">No biographies saved yet.</p><Link href="/biographies" className="mt-4 inline-block text-[var(--primary)]">Browse biographies</Link></div>}</div>; }

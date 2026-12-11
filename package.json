@@ -17,11 +17,12 @@
     "audit:seo": "node scripts/audit-seo.mjs",
     "audit:assets": "node scripts/audit-assets.mjs",
     "audit:content": "node scripts/audit-content.mjs",
+    "audit:biographies": "node scripts/audit-biographies.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",
     "route:inventory": "node scripts/route-inventory.mjs",
-    "verify:production": "npm run lint && npx tsc --noEmit && npm run i18n:validate && npm run theme:validate && npm run responsive:audit && npm run audit:content && npm run audit:seo && npm run audit:assets && npm run build && npm run audit:production && npm run audit:links && npm run audit:privacy && npm run audit:performance && npm run route:inventory"
+    "verify:production": "npm run lint && npx tsc --noEmit && npm run i18n:validate && npm run theme:validate && npm run responsive:audit && npm run audit:content && npm run audit:biographies && npm run audit:seo && npm run audit:assets && npm run build && npm run audit:production && npm run audit:links && npm run audit:privacy && npm run audit:performance && npm run route:inventory"
   },
   "dependencies": {
     "@types/node": "^22.10.2",
