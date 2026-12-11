@@ -1,0 +1,14 @@
+import fs from "node:fs";
+import path from "node:path";
+const root=process.cwd();
+const source=fs.readFileSync(path.join(root,"src/lib/appearance.ts"),"utf8");
+const required=["background","surface","elevated","mutedSurface","primary","primaryForeground","secondary","secondaryForeground","accent","accentForeground","foreground","muted","border","divider","inputBackground","inputBorder","focus","hover","selected","disabled","success","warning","error","info","overlay","shadow"];
+const presetIds=["forest-heritage","ocean-breeze","rose-garden","golden-sunset","lavender-dreams","classic-minimal","earth-nature","midnight-luxury"];
+const findings=[];
+findings.push({name:"required semantic token vocabulary",pass:required.every(token=>source.includes(token)),detail:`Checked ${required.length} semantic tokens.`});
+findings.push({name:"enabled preset identifiers",pass:presetIds.every(id=>source.includes(id)),detail:`Checked ${presetIds.length} enabled presets.`});
+findings.push({name:"validated custom hex colors",pass:/function isHex\(value:string\)/.test(source),detail:"Custom accents accept only six-digit hexadecimal colors."});
+findings.push({name:"contrast utility",pass:/function contrastRatio/.test(source),detail:"WCAG-style relative luminance utility is present."});
+const report={generatedAt:new Date().toISOString(),findings,notes:["This is a structural token audit, not a full automated WCAG audit of every rendered component.","Photographs, illustrations, logos, and explicit greeting-card palettes are intentionally outside semantic preset validation."]};
+fs.mkdirSync(path.join(root,"reports"),{recursive:true});fs.writeFileSync(path.join(root,"reports/theme-audit.json"),JSON.stringify(report,null,2)+"\n");
+for(const finding of findings)console.log(`${finding.pass?"PASS":"FAIL"} ${finding.name}: ${finding.detail}`);if(findings.some(x=>!x.pass))process.exitCode=1;

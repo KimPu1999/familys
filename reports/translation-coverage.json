@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-11T13:56:44.955Z",
+  "structuralChecks": [
+    {
+      "name": "dictionary parity",
+      "pass": true,
+      "detail": "English and Myanmar dictionaries are structurally keyed together."
+    },
+    {
+      "name": "supported locale mapping",
+      "pass": true,
+      "detail": "Myanmar uses the BCP 47 locale my-MM."
+    },
+    {
+      "name": "versioned persistence",
+      "pass": true,
+      "detail": "Language preference storage is versioned."
+    },
+    {
+      "name": "safe normalization",
+      "pass": true,
+      "detail": "Search/content normalization uses NFC."
+    }
+  ],
+  "note": "UI dictionary coverage is structural; family-content translation coverage is reported separately and is optional until authorized translations exist."
+}

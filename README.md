@@ -12,3 +12,33 @@ npm run dev
 The site is configured for static export with `npm run build`. Replace the fictional sample content in `src/lib/data.ts` and branding in `src/lib/config.ts`.
 
 Family content is public static content when deployed. LocalStorage stores only non-sensitive display preferences; it is not a security boundary. Keep private information and photographs out of the repository unless hosting-level access controls are in place.
+
+## Localization
+
+The site supports English (`en` / `en-US`) and Myanmar (`mm` / `my-MM`) through the single `LanguageProvider` in `src/app/providers.tsx`. The selected language is stored in the versioned `family-language:v1` LocalStorage key, and the provider updates the document language without changing the current route or page state.
+
+Shared UI translations live in `src/lib/i18n.ts`. Use the typed `t()` function from `useLanguage()` for interface copy, `formatDate()` for date-only family records, `formatNumber()` for display values, and `normalizeSearchText()` for bilingual search. Missing family-content translations fall back to the authorized source text; they are not fabricated.
+
+Run localization checks with:
+
+```bash
+npm run i18n:validate
+npm run i18n:audit
+```
+
+The structural report is written to `reports/translation-coverage.json`. The current routing strategy keeps stable non-prefixed URLs and applies language client-side, so language-specific SEO indexing is intentionally limited. Myanmar UI uses Unicode text, `my-MM` formatting, and language-aware typography tokens; no runtime translation service is used.
+
+## Appearance
+
+Appearance state is centralized in `AppearanceProvider` and persisted under `family-appearance:v1`. `next-themes` remains the single source of truth for light, dark, and system resolution; semantic CSS variables are updated for the selected preset and resolved mode. The default Forest Heritage preset is joined by Ocean Breeze, Rose Garden, Golden Sunset, Lavender Dreams, Classic Minimal, Earth and Nature, and Midnight Luxury.
+
+Appearance preferences include safe custom accents, typography scale, layout density, content width, radius, shadows, motion, high contrast, and link underlines. Import/export is browser-local JSON and excludes family content, bookmarks, history, wishlists, and checklists. Existing `family-font-size` and `family-motion` values are migrated on first load without clearing unrelated LocalStorage data.
+
+Run the appearance audit with:
+
+```bash
+npm run theme:validate
+npm run theme:audit
+```
+
+The structural token report is written to `reports/theme-audit.json`. Contrast helpers are available in `src/lib/appearance.ts`; automated reports are structural checks and do not replace manual WCAG review of every rendered route.

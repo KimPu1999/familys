@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "i18n:audit": "node scripts/audit-translations.mjs",
+    "i18n:validate": "node scripts/audit-translations.mjs",
+    "theme:audit": "node scripts/audit-theme.mjs",
+    "theme:validate": "node scripts/audit-theme.mjs"
   },
   "dependencies": {
     "@types/node": "^22.10.2",

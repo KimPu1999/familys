@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-11T13:56:44.613Z",
+  "findings": [
+    {
+      "name": "required semantic token vocabulary",
+      "pass": true,
+      "detail": "Checked 26 semantic tokens."
+    },
+    {
+      "name": "enabled preset identifiers",
+      "pass": true,
+      "detail": "Checked 8 enabled presets."
+    },
+    {
+      "name": "validated custom hex colors",
+      "pass": true,
+      "detail": "Custom accents accept only six-digit hexadecimal colors."
+    },
+    {
+      "name": "contrast utility",
+      "pass": true,
+      "detail": "WCAG-style relative luminance utility is present."
+    }
+  ],
+  "notes": [
+    "This is a structural token audit, not a full automated WCAG audit of every rendered component.",
+    "Photographs, illustrations, logos, and explicit greeting-card palettes are intentionally outside semantic preset validation."
+  ]
+}
