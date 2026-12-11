@@ -1,0 +1,1 @@
+import { JournalDetail } from "@/components/journal"; import { publishedTraditions } from "@/lib/journal"; export function generateStaticParams(){return publishedTraditions.map(x=>({slug:x.slug!}))} export const dynamicParams=false; export default async function Page({params}:{params:Promise<{slug:string}>}){return <JournalDetail slug={(await params).slug} kind="tradition"/>}

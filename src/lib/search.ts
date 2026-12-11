@@ -1,4 +1,4 @@
-import { members, albums, memories, events, adventures, journal, history, galleryMedia } from "./data";
+import { members, albums, memories, events, adventures, journal, history, galleryMedia, recipes, traditions, libraryCollections } from "./data";
 export type SearchResult = { id:string; title:string; description:string; href:string; category:string; keywords?:string };
 export const searchIndex: SearchResult[] = [
   { id:"page-family", title:"Family members", description:"Meet the people who make this family what it is.", href:"/family", category:"Page", keywords:"people roots" },
@@ -9,7 +9,10 @@ export const searchIndex: SearchResult[] = [
   ...memories.map(m=>({id:m.id,title:m.title,description:m.excerpt,href:"/memories",category:"Memory",keywords:m.author})),
   ...events.map(e=>({id:e.id,title:e.title,description:e.description,href:"/events",category:"Event",keywords:e.type})),
   ...adventures.map(a=>({id:a.id,title:a.title,description:a.excerpt,href:"/adventures",category:"Adventure",keywords:a.location})),
-  ...journal.map(j=>({id:j.id,title:j.title,description:j.excerpt,href:"/journal",category:"Journal",keywords:j.category})),
+  ...journal.filter(j=>j.published!==false).map(j=>({id:j.id,title:j.title,description:j.excerpt,href:`/journal/${j.contentType === "story" ? "stories" : j.contentType === "letter" ? "letters" : j.contentType === "life-lesson" ? "life-lessons" : j.contentType === "reflection" ? "reflections" : "stories"}/${j.slug}`,category:"Journal",keywords:[j.category,...(j.tags||[])].join(" ")})),
+  ...recipes.filter(r=>r.published!==false).map(r=>({id:r.id,title:r.title,description:r.description,href:`/journal/recipes/${r.slug}`,category:"Recipe",keywords:[...r.tags,...r.ingredients.map(i=>i.name)].join(" ")})),
+  ...traditions.filter(t=>t.published!==false).map(t=>({id:t.id,title:t.title,description:t.description,href:`/journal/traditions/${t.slug}`,category:"Tradition",keywords:[t.season,t.category||""].join(" ")})),
+  ...libraryCollections.filter(c=>c.published!==false).map(c=>({id:c.id,title:c.title,description:c.description,href:"/journal/library",category:"Library",keywords:"heritage collection"})),
   ...galleryMedia.filter(media=>media.published!==false).map(media=>({id:media.id,title:media.title,description:media.description,href:`/gallery/${media.mediaType}s/${media.slug}`,category:media.mediaType,keywords:media.tags.join(" ")})),
 ];
 export function searchContent(query:string){ const normalized=query.normalize("NFC").trim().toLocaleLowerCase(); if(!normalized)return []; return searchIndex.filter(item=>[item.title,item.description,item.category,item.keywords||""].join(" ").normalize("NFC").toLocaleLowerCase().includes(normalized)).sort((a,b)=>Number(b.title.toLocaleLowerCase().startsWith(normalized))-Number(a.title.toLocaleLowerCase().startsWith(normalized))); }

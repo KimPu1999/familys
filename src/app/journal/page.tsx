@@ -1,1 +1,1 @@
-import { JournalPage } from "@/components/page"; export const metadata={title:"Journal"}; export default JournalPage;
+import { JournalHome } from "@/components/journal"; export const metadata={title:"Journal — Stories Worth Keeping"}; export default JournalHome;
