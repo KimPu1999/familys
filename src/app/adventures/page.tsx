@@ -1,1 +1,1 @@
-import { AdventuresPage } from "@/components/page"; export const metadata={title:"Adventures"}; export default AdventuresPage;
+import { AdventuresHome } from "@/components/adventures"; export const metadata={title:"Adventures"}; export default AdventuresHome;
