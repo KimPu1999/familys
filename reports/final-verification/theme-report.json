@@ -1,0 +1,6 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "command": "npm run theme:validate",
+  "verified": ["theme token coverage", "preset references", "system/light/dark configuration", "appearance persistence/import structure"],
+  "notTested": ["contrast of every rendered preset", "browser color-scheme behavior on every device"]
+}

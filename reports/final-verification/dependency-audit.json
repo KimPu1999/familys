@@ -1,0 +1,6 @@
+{
+  "status": "NOT TESTED",
+  "command": "npm audit --omit=dev --audit-level=high",
+  "result": "The npm registry request failed with ENOTFOUND registry.npmjs.org in this environment.",
+  "action": "Run the command from a network-enabled environment before release; apply only compatible targeted updates."
+}

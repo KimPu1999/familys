@@ -1,0 +1,5 @@
+{
+  "status": "NOT_AVAILABLE",
+  "reason": "No pre-optimization artifact baseline was captured before this verification pass.",
+  "policy": "Do not invent a before/after improvement percentage; use performance-after.json for the measured export artifact and run Lighthouse in a browser-enabled environment for runtime metrics."
+}

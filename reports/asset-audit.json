@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-11T14:23:11.396Z",
+  "findings": [
+    {
+      "name": "asset /favicon.svg",
+      "pass": true,
+      "detail": "/Users/kimpu/Desktop/familys/src/lib/config.ts"
+    },
+    {
+      "name": "asset /favicon.svg",
+      "pass": true,
+      "detail": "/Users/kimpu/Desktop/familys/src/lib/config.ts"
+    }
+  ],
+  "notes": [
+    "Remote legacy sample URLs are not treated as local approved assets."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "result": "No destructive cleanup performed.",
+  "reason": "Static source reachability cannot safely distinguish intentional public assets, route-level code, and future family content.",
+  "action": "Review candidates manually before removing anything; preserve private-media and user-authored content."
+}

@@ -1,3 +1,3 @@
-import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next"; import { siteConfig } from "@/lib/config";
 export const dynamic = "force-static";
-export default function robots(): MetadataRoute.Robots { return { rules:{ userAgent:"*", disallow:"/" } }; }
+export default function robots(): MetadataRoute.Robots { const origin=siteConfig.productionDomain.replace(/\/$/,""); if(!siteConfig.publicIndexing)return {rules:{userAgent:"*",disallow:"/"}}; return {rules:{userAgent:"*",allow:"/",disallow:["/settings","/journal/bookmarks","/journal/history","/memories/favorites","/events/favorites","/gallery/favorites","/adventures/favorites","/adventures/wishlist","/adventures/packing"]},sitemap:origin?`${origin}/sitemap.xml`:undefined}; }

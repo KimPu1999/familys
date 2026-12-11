@@ -1,0 +1,8 @@
+{
+  "status": "PARTIAL",
+  "inventory": ["navigation", "mobile menu", "search", "theme/language", "filters", "favorites/bookmarks", "print", "recipe serving controls", "settings import/export", "calendar/map/tree controls"],
+  "staticEvidence": ["21 internal links passed structural validation", "TypeScript and production build passed"],
+  "browserTestedControls": [],
+  "notTested": ["focus restoration", "gallery lightbox gestures", "Family Tree export", "greeting PNG export", "cooking timer", "live deployment interactions"],
+  "note": "A control is not marked PASS solely because a button exists in source code."
+}

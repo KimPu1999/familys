@@ -42,3 +42,25 @@ npm run theme:audit
 ```
 
 The structural token report is written to `reports/theme-audit.json`. Contrast helpers are available in `src/lib/appearance.ts`; automated reports are structural checks and do not replace manual WCAG review of every rendered route.
+
+## Responsive UI
+
+The site uses a mobile-first layout strategy with shared container widths, fluid heading adjustments, safe-area padding, responsive media defaults, and compact tablet navigation below `xl`. The mobile drawer remains the single navigation surface; no duplicate mobile website is rendered. Dense controls such as calendars, trees, galleries, and maps may use intentional internal scrolling rather than document-wide overflow suppression.
+
+Run the static responsive audit with:
+
+```bash
+npm run responsive:audit
+```
+
+It writes `reports/responsive-audit.json` for the supported viewport matrix. Browser screenshots, device-specific Safari checks, and visual regression baselines require browser automation and are reported separately when available.
+
+## Production release
+
+Phase 15 uses Node 22/npm 10, `npm ci`, GitHub Actions, and Vercel static output. Run the complete local release gate with:
+
+```bash
+npm run verify:production
+```
+
+Deployment instructions are in `docs/DEPLOYMENT.md`; content approval and privacy rules are in `docs/CONTENT-GUIDE.md` and `docs/PRIVACY.md`; backup and rollback procedures are in `docs/BACKUP.md` and `docs/ROLLBACK.md`. The current release candidate is intentionally privacy-first and remains deployment NO-GO until real Vercel protection, domain/HTTPS, dependency audit, browser verification, and human family-content approval are completed.

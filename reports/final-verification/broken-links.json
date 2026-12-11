@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-11T14:21:04.111Z",
+  "linkCount": 21,
+  "findings": [
+    {
+      "name": "internal link /",
+      "pass": true,
+      "detail": "src/app/error.tsx"
+    },
+    {
+      "name": "internal link /family",
+      "pass": true,
+      "detail": "src/app/family/[slug]/page.tsx"
+    },
+    {
+      "name": "internal link /family-tree",
+      "pass": true,
+      "detail": "src/app/family/[slug]/page.tsx"
+    },
+    {
+      "name": "internal link /memories",
+      "pass": true,
+      "detail": "src/app/family/[slug]/page.tsx"
+    },
+    {
+      "name": "internal link /family",
+      "pass": true,
+      "detail": "src/app/family/[slug]/page.tsx"
+    },
+    {
+      "name": "internal link /gallery/albums",
+      "pass": true,
+      "detail": "src/app/gallery/albums/[slug]/page.tsx"
+    },
+    {
+      "name": "internal link /",
+      "pass": true,
+      "detail": "src/app/not-found.tsx"
+    },
+    {
+      "name": "internal link /journal",
+      "pass": true,
+      "detail": "src/app/not-found.tsx"
+    },
+    {
+      "name": "internal link /about",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /family",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /family-tree",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /gallery",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /memories",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /memories",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /events",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /adventures",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /adventures",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /journal",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /family",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /memories",
+      "pass": true,
+      "detail": "src/app/page.tsx"
+    },
+    {
+      "name": "internal link /settings/appearance",
+      "pass": true,
+      "detail": "src/app/settings/page.tsx"
+    }
+  ],
+  "limitations": [
+    "Dynamic template links are checked structurally; concrete published params are covered by the production build and route inventory."
+  ]
+}

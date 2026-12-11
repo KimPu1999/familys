@@ -1,0 +1,6 @@
+{
+  "status": "PARTIAL",
+  "staticChecks": ["semantic landmarks present in root layout", "skip link present", "focus-visible styles present", "responsive touch-target utility present", "reduced-motion CSS present", "localized document lang updates present"],
+  "notTested": ["WCAG automated browser scan", "screen reader behavior", "keyboard traversal of every route", "contrast scan of every rendered preset", "real device reflow"],
+  "evidence": ["npm run responsive:audit", "npm run theme:validate", "npm run build"]
+}

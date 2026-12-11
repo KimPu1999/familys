@@ -1,0 +1,4 @@
+import type { Metadata } from "next"; import { siteConfig } from "./config";
+export function canonicalUrl(path=""){if(!siteConfig.productionDomain)return undefined;return `${siteConfig.productionDomain.replace(/\/$/,"")}/${path.replace(/^\//,"")}`.replace(/\/$/,path?"":"/")}
+export function pageMetadata(title:string,description=siteConfig.description,path?:string):Metadata{return {title,description,alternates:canonicalUrl(path)!==undefined?{canonical:canonicalUrl(path)}:undefined,robots:siteConfig.publicIndexing?undefined:{index:false,follow:false},openGraph:{title,description,siteName:siteConfig.name,type:"website",url:path?canonicalUrl(path):undefined,locale:"en_US"},twitter:{card:"summary",title,description}}}
+export function jsonLd(value:Record<string,unknown>){return {"@context":"https://schema.org",...value};}

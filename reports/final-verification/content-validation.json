@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-11T14:20:18.939Z",
+  "findings": [
+    {
+      "name": "canonical family validator exists",
+      "pass": true,
+      "detail": "Family IDs, slugs, generations, and relationships have a build-time validator."
+    },
+    {
+      "name": "cross-model identifier review",
+      "pass": true,
+      "reviewRequired": true,
+      "detail": "Cross-model literal reuse requires review: i1, i2, i3, everyday, v1"
+    },
+    {
+      "name": "cross-model slug review",
+      "pass": true,
+      "reviewRequired": true,
+      "detail": "Cross-model slug reuse requires review: garden-lanterns"
+    },
+    {
+      "name": "sample content labeling",
+      "pass": true,
+      "detail": "Sample content is visibly labeled in canonical data."
+    }
+  ],
+  "limitations": [
+    "Literal checks span multiple domain models; repeated IDs/slugs can be valid when route namespaces differ.",
+    "Type-level reference validation is performed by the production build and existing domain utilities."
+  ]
+}

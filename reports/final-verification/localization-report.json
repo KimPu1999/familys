@@ -1,0 +1,6 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "command": "npm run i18n:validate",
+  "verified": ["dictionary key parity", "locale metadata", "localStorage language persistence", "NFC-normalized Myanmar strings"],
+  "notTested": ["professional linguistic review", "native-speaker copy approval", "every translated string in a browser viewport"]
+}

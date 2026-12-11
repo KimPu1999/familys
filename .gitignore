@@ -5,3 +5,9 @@ out
 *.log
 .env*
 !.env.example
+.vercel
+coverage
+playwright-report
+test-results
+screenshots
+private-media

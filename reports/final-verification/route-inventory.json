@@ -1,0 +1,400 @@
+{
+  "generatedAt": "2026-12-11T14:23:11.678Z",
+  "routeCount": 78,
+  "routes": [
+    {
+      "url": "/about",
+      "source": "src/app/about/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/destinations/[slug]",
+      "source": "src/app/adventures/destinations/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/destinations",
+      "source": "src/app/adventures/destinations/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/diary/[slug]",
+      "source": "src/app/adventures/diary/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/diary",
+      "source": "src/app/adventures/diary/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/favorites",
+      "source": "src/app/adventures/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/map",
+      "source": "src/app/adventures/map/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/memory-book",
+      "source": "src/app/adventures/memory-book/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/packing",
+      "source": "src/app/adventures/packing/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures",
+      "source": "src/app/adventures/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/timeline",
+      "source": "src/app/adventures/timeline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/trips/[slug]",
+      "source": "src/app/adventures/trips/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/trips/[slug]/print",
+      "source": "src/app/adventures/trips/[slug]/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/trips",
+      "source": "src/app/adventures/trips/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/adventures/wishlist",
+      "source": "src/app/adventures/wishlist/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/[slug]",
+      "source": "src/app/events/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/anniversaries",
+      "source": "src/app/events/anniversaries/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/archive",
+      "source": "src/app/events/archive/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/birthdays",
+      "source": "src/app/events/birthdays/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/calendar",
+      "source": "src/app/events/calendar/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/celebrations",
+      "source": "src/app/events/celebrations/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/favorites",
+      "source": "src/app/events/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/greetings",
+      "source": "src/app/events/greetings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events",
+      "source": "src/app/events/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/events/upcoming",
+      "source": "src/app/events/upcoming/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/family/[slug]",
+      "source": "src/app/family/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/family",
+      "source": "src/app/family/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/family-tree",
+      "source": "src/app/family-tree/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/albums/[slug]",
+      "source": "src/app/gallery/albums/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/albums",
+      "source": "src/app/gallery/albums/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/favorites",
+      "source": "src/app/gallery/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery",
+      "source": "src/app/gallery/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/photos/[slug]",
+      "source": "src/app/gallery/photos/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/photos",
+      "source": "src/app/gallery/photos/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/timeline",
+      "source": "src/app/gallery/timeline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/videos/[slug]",
+      "source": "src/app/gallery/videos/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/gallery/videos",
+      "source": "src/app/gallery/videos/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/bookmarks",
+      "source": "src/app/journal/bookmarks/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/history",
+      "source": "src/app/journal/history/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/letters/[slug]",
+      "source": "src/app/journal/letters/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/letters",
+      "source": "src/app/journal/letters/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/library",
+      "source": "src/app/journal/library/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/life-lessons/[slug]",
+      "source": "src/app/journal/life-lessons/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/life-lessons",
+      "source": "src/app/journal/life-lessons/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal",
+      "source": "src/app/journal/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/quotes",
+      "source": "src/app/journal/quotes/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/recipe-book",
+      "source": "src/app/journal/recipe-book/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/recipes/[slug]",
+      "source": "src/app/journal/recipes/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/recipes/[slug]/print",
+      "source": "src/app/journal/recipes/[slug]/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/recipes",
+      "source": "src/app/journal/recipes/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/reflections/[slug]",
+      "source": "src/app/journal/reflections/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/reflections",
+      "source": "src/app/journal/reflections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/stories/[slug]",
+      "source": "src/app/journal/stories/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/stories/[slug]/print",
+      "source": "src/app/journal/stories/[slug]/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/stories",
+      "source": "src/app/journal/stories/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/traditions/[slug]",
+      "source": "src/app/journal/traditions/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/journal/traditions",
+      "source": "src/app/journal/traditions/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/[slug]",
+      "source": "src/app/memories/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/[slug]/print",
+      "source": "src/app/memories/[slug]/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/favorites",
+      "source": "src/app/memories/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/history",
+      "source": "src/app/memories/history/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/milestones",
+      "source": "src/app/memories/milestones/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/on-this-day",
+      "source": "src/app/memories/on-this-day/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories",
+      "source": "src/app/memories/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/scrapbook",
+      "source": "src/app/memories/scrapbook/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memories/timeline",
+      "source": "src/app/memories/timeline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/",
+      "source": "src/app/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/privacy",
+      "source": "src/app/privacy/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/accessibility",
+      "source": "src/app/settings/accessibility/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/appearance",
+      "source": "src/app/settings/appearance/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/backup",
+      "source": "src/app/settings/backup/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/calendar",
+      "source": "src/app/settings/calendar/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/gallery",
+      "source": "src/app/settings/gallery/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/language",
+      "source": "src/app/settings/language/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings",
+      "source": "src/app/settings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/privacy",
+      "source": "src/app/settings/privacy/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/reading",
+      "source": "src/app/settings/reading/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/typography",
+      "source": "src/app/settings/typography/page.tsx",
+      "generated": true
+    }
+  ],
+  "notes": [
+    "Dynamic route templates are verified by the Next.js production build and their concrete published params.",
+    "Expected HTTP status is 200 for generated routes and 404 for custom not-found output."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-11T14:23:11.962Z",
+  "findings": [
+    {
+      "name": "static export exists",
+      "pass": true,
+      "detail": "Found 99 generated HTML files."
+    },
+    {
+      "name": "no unsafe HTML renderer",
+      "pass": true,
+      "detail": "No unsafe HTML rendering APIs found in source."
+    },
+    {
+      "name": "no obvious credentials",
+      "pass": true,
+      "detail": "No common credential patterns found; this is not a secret-management guarantee."
+    },
+    {
+      "name": "privacy-first robots",
+      "pass": true,
+      "detail": "Robots behavior is controlled by centralized indexing policy."
+    },
+    {
+      "name": "favicon output",
+      "pass": true,
+      "detail": "Favicon is present in static output."
+    }
+  ],
+  "limitations": [
+    "No real production HTTP headers can be verified before deployment.",
+    "Browser accessibility, Lighthouse, real-device, and field Web Vitals testing require external/browser tooling.",
+    "Dependency vulnerability status requires npm audit/network access."
+  ]
+}

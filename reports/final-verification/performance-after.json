@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-11T14:21:04.710Z",
+  "conditions": {
+    "source": "fresh static export",
+    "node": "v22.22.3",
+    "network": "not applicable for file-size measurement"
+  },
+  "measurements": {
+    "staticOutputBytes": 4519344,
+    "staticOutputFiles": 306,
+    "staticJavaScriptBytes": 1155722,
+    "staticJavaScriptFiles": 107
+  },
+  "webVitals": {
+    "status": "NOT_TESTED",
+    "reason": "No browser/Lighthouse/field instrumentation was available."
+  },
+  "limitations": [
+    "These are artifact-size measurements, not LCP, INP, CLS, or field performance results."
+  ]
+}

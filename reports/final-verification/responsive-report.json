@@ -1,0 +1,6 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "command": "npm run responsive:audit",
+  "verified": ["responsive utilities", "mobile navigation structure", "touch-target utility", "reduced-motion styles", "breakpoint references", "viewport metadata"],
+  "notTested": ["real-device screenshots", "browser viewport reflow on every route", "landscape/tablet visual QA"]
+}
