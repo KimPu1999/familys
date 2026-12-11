@@ -1,1 +1,1 @@
-import { TreePage } from "@/components/page"; export const metadata={title:"Family tree"}; export default TreePage;
+import FamilyTree from "@/components/tree"; export const metadata={title:"Family tree"}; export default FamilyTree;

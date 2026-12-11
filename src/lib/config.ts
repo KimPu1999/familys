@@ -3,9 +3,7 @@ export const siteConfig = {
   description: "A quiet digital home for family stories, shared memories, and the traditions that bring us together.",
   logoPath: "/favicon.svg", defaultLanguage: "en" as const, defaultTheme: "system" as const,
   productionDomain: process.env.NEXT_PUBLIC_SITE_URL || "",
-  navigation: [
-    { href: "/about", label: "About" }, { href: "/family", label: "Family" }, { href: "/family-tree", label: "Family tree" },
-    { href: "/gallery", label: "Gallery" }, { href: "/memories", label: "Memories" }, { href: "/events", label: "Events" },
-  ], socialLinks: [], copyright: "© 2026 Our Family", contact: "family@example.com",
+  navigation: [], socialLinks: [], copyright: "© 2026 Our Family", contact: "",
   seo: { noIndex: true, titleTemplate: "%s · Our Family" }, featureFlags: { adventures: true, journal: true },
+  announcement: { enabled: true, id: "welcome-2026", href: "/about", message: { en: "Welcome to our shared family album", mm: "ကျွန်ုပ်တို့၏ မိသားစုအယ်လ်ဘမ်မှ ကြိုဆိုပါတယ်" }, dismissible: true },
 };
