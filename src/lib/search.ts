@@ -1,4 +1,4 @@
-import { members, albums, memories, events, adventures, journal, history, galleryMedia, recipes, traditions, libraryCollections, biographies } from "./data";
+import { members, albums, memories, events, adventures, journal, history, galleryMedia, recipes, traditions, libraryCollections, biographies, museumArtifacts } from "./data";
 export type SearchResult = { id:string; title:string; description:string; href:string; category:string; keywords?:string };
 export const searchIndex: SearchResult[] = [
   { id:"page-family", title:"Family members", description:"Meet the people who make this family what it is.", href:"/family", category:"Page", keywords:"people roots" },
@@ -6,6 +6,7 @@ export const searchIndex: SearchResult[] = [
   { id:"page-biographies", title:"Biographies", description:"Discover the lives, experiences, memories and wisdom across generations.", href:"/biographies", category:"Biographies", keywords:"life journey childhood education career achievements" },
   ...members.filter(m=>m.published!==false).map(m=>({id:m.id,title:m.name,description:m.bio,href:`/family/${m.slug}`,category:"Family",keywords:[m.role,m.localizedName||"",m.occupation||"",...(m.interests||[])].join(" ")})),
   ...biographies.filter(b=>b.published!==false).map(b=>({id:b.id,title:b.title.en,description:b.introduction.en,href:`/biographies/${b.slug}`,category:"Biography",keywords:[b.title.mm||"",b.subtitle?.en||"",b.subtitle?.mm||""].join(" ")})),
+  ...museumArtifacts.filter(a=>a.published!==false).map(a=>({id:a.id,title:a.title.en,description:a.shortDescription.en,href:`/museum/artifacts/${a.slug}`,category:"Museum artifact",keywords:[a.accessionNumber,a.artifactType,a.materials?.en||""].join(" ")})),
   ...history.filter(item=>item.published).map(item=>({id:item.id,title:item.title,description:item.description,href:"/about",category:"History",keywords:item.year})),
   ...albums.map(a=>({id:a.id,title:a.title,description:`${a.count} photographs`,href:"/gallery",category:"Gallery",keywords:"photographs album"})),
   ...memories.map(m=>({id:m.id,title:m.title,description:m.excerpt,href:"/memories",category:"Memory",keywords:m.author})),

@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-11T15:12:35.954Z",
+  "status": "PASS",
+  "findings": [
+    {
+      "name": "museum artifact model",
+      "pass": true
+    },
+    {
+      "name": "unique accession numbers",
+      "pass": true
+    },
+    {
+      "name": "archive validation utility",
+      "pass": true
+    },
+    {
+      "name": "museum route coverage",
+      "pass": true,
+      "detail": "19 route files"
+    },
+    {
+      "name": "privacy-safe empty document/provenance inputs",
+      "pass": true
+    }
+  ],
+  "notes": [
+    "Structural checks only; browser viewers, print dialogs, rights review, and publication approval require separate verification."
+  ]
+}

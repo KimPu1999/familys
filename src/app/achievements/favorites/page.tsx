@@ -1,0 +1,5 @@
+"use client";
+import { useEffect, useState } from "react";
+import { AchievementCard, AchievementEmpty } from "@/components/achievements";
+import { publishedAchievements } from "@/lib/achievements";
+export default function AchievementFavoritesPage() { const [ids,setIds]=useState<string[]>([]); useEffect(()=>{try{const value=JSON.parse(localStorage.getItem("family-achievement-favorites-v1")||"[]");if(Array.isArray(value))setIds(value)}catch{}},[]);const items=publishedAchievements.filter((achievement)=>ids.includes(achievement.id));return items.length?<div className="container-site py-16"><div className="eyebrow">Saved on this browser</div><h1 className="display mt-3 text-6xl sm:text-8xl">Favorite achievements.</h1><div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{items.map((achievement)=><AchievementCard achievement={achievement} key={achievement.id}/>)}</div></div>:<AchievementEmpty title="Favorite achievements." description="Save an approved achievement to keep it close in this browser."/>; }
