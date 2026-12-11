@@ -1,0 +1,1 @@
+import { MediaCollection } from "@/components/gallery"; export const metadata={title:"Photos"}; export default function Photos(){return <MediaCollection onlyType="photo" title="Family photos" description="Portraits, gatherings, travel, and the everyday moments that stay with us."/>}

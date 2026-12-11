@@ -1,0 +1,7 @@
+import { albums, galleryCategories, galleryMedia } from "./data"; import type { GalleryAlbum, GalleryMedia } from "./types";
+export const publishedMedia=galleryMedia.filter(media=>media.published!==false); export const publishedAlbums=albums.filter(album=>album.published!==false);
+export const mediaBySlug=(slug:string)=>publishedMedia.find(media=>media.slug===slug); export const albumBySlug=(slug:string)=>publishedAlbums.find(album=>album.slug===slug);
+export const mediaYear=(media:GalleryMedia)=>media.captureDate.slice(0,4); export const mediaCategory=(media:GalleryMedia)=>galleryCategories.find(c=>media.categoryIds.includes(c.id))?.name||"Uncategorized";
+export const albumMedia=(album:GalleryAlbum)=>publishedMedia.filter(media=>album.mediaIds?.includes(media.id));
+export function galleryStats(){return {photos:publishedMedia.filter(m=>m.mediaType==="photo").length,videos:publishedMedia.filter(m=>m.mediaType==="video").length,albums:publishedAlbums.length,years:new Set(publishedMedia.map(mediaYear)).size,featured:publishedMedia.filter(m=>m.featured).length};}
+export function searchMedia(query:string){const q=query.normalize("NFC").trim().toLocaleLowerCase();return !q?publishedMedia:[...publishedMedia].filter(media=>[media.title,media.description,media.location||"",media.tags.join(" "),mediaYear(media),mediaCategory(media)].join(" ").normalize("NFC").toLocaleLowerCase().includes(q));}

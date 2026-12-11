@@ -1,0 +1,1 @@
+import { MediaCollection } from "@/components/gallery"; export const metadata={title:"Videos"}; export default function Videos(){return <MediaCollection onlyType="video" title="Family videos" description="Moving memories with a little more time in them."/>}

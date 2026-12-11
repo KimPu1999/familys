@@ -1,1 +1,1 @@
-import { GalleryPage } from "@/components/page"; export const metadata={title:"Gallery"}; export default GalleryPage;
+import { GalleryHome } from "@/components/gallery"; export const metadata={title:"Gallery"}; export default GalleryHome;
