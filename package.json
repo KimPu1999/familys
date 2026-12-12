@@ -26,6 +26,8 @@
     "voices:audit": "node scripts/audit-voices.mjs",
     "capsules:validate": "node scripts/audit-capsules.mjs",
     "capsules:audit": "node scripts/audit-capsules.mjs",
+    "books:validate": "node scripts/audit-books.mjs",
+    "books:audit": "node scripts/audit-books.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",

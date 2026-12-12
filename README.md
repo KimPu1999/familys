@@ -19,6 +19,10 @@ Phase 21 provides a privacy-first audio heritage foundation at `/voices`. Publis
 
 Phase 22 provides a privacy-first time-capsule foundation at `/time-capsule`. Published capsules require approved static records; local drafts and letters remain browser-local. Client-side opening dates are editorial guidance, not secure time locks. Run `npm run capsules:validate` before adding approved capsule data. Metadata JSON export does not include media blobs.
 
+## Universal family books
+
+Phase 23 provides a shared book architecture at `/books` with fifteen templates, local draft creation, cover/layout/typography/print studios, canonical content references, browser-native printing, and privacy-safe local book storage foundations. Run `npm run books:validate` before adding approved published book definitions. Browser print/PDF output varies by browser, OS, fonts, and printer settings.
+
 To preview the production export locally:
 
 ```bash

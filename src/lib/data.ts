@@ -1,4 +1,4 @@
-import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute, AudioAsset, AudioCategory, AudioTranscript, AudioChapter, VoiceStory, OralHistoryInterview, AudioCollection, FutureLetter, HistoricalSnapshot, FamilyGoal, GoalSnapshot, TimeCapsule, CapsuleCollection } from "./types";
+import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute, AudioAsset, AudioCategory, AudioTranscript, AudioChapter, VoiceStory, OralHistoryInterview, AudioCollection, FutureLetter, HistoricalSnapshot, FamilyGoal, GoalSnapshot, TimeCapsule, CapsuleCollection, BookTemplate, BookDefinition } from "./types";
 
 export const members: FamilyMember[] = [
   { id: "m1", slug:"maya-willow", name: "Maya Willow", role: "Family storyteller", generation: 1, generationId:"g1", bio: "Keeps the family calendar, recipes, and the best stories.", initials: "MW", accent: "#A3B18A", featured:true, published:true, occupation:"Story keeper", interests:["Recipes","Gardening"], quote:"There is always room for one more." },
@@ -109,3 +109,25 @@ export const familyGoals: FamilyGoal[] = [];
 export const goalSnapshots: GoalSnapshot[] = [];
 export const timeCapsules: TimeCapsule[] = [];
 export const capsuleCollections: CapsuleCollection[] = [];
+
+const bookTypography={headingFont:"playfair",bodyFont:"lora",myanmarHeadingFont:"noto-serif-myanmar",myanmarBodyFont:"noto-sans-myanmar",headingSize:"large" as const,bodySize:"medium" as const,captionSize:"small" as const,lineHeight:"comfortable" as const,alignment:"left" as const,readingWidth:"standard" as const};
+const bookPrint={paperSize:"A4" as const,orientation:"portrait" as const,marginTop:18,marginBottom:18,marginLeft:18,marginRight:18,includeCover:true,includeBackCover:true,includeSources:true,includePageNumbers:false};
+const bookTemplate=(bookType:BookTemplate["bookType"],id:string,name:string,mm:string,description:string):BookTemplate=>({id,bookType,localizedName:{en:name,mm},localizedDescription:{en:description,mm:description},coverPresetId:"forest-heritage",suggestedChapterTypes:["dedication","introduction","content","sources"],allowedContentTypes:["member","memory","photo","journal","artifact"],defaultLayoutIds:["single-column","image-text-split","chapter-divider"],defaultTypography:bookTypography,defaultPrint:bookPrint});
+export const bookTemplates: BookTemplate[]=[
+  bookTemplate("family-history","family-history","Family History Book","မိသားစုသမိုင်းစာအုပ်","Origins, generations, traditions, and documented heritage."),
+  bookTemplate("family-tree","family-tree","Family Tree Book","မိသားစုသစ်ပင်စာအုပ်","Recorded generations and relationships."),
+  bookTemplate("biography","biography","Biography Book","ကိုယ်ရေးအတ္ထုပ္ပတ္တိစာအုပ်","A life journey assembled from approved records."),
+  bookTemplate("photo","photo","Family Photo Book","မိသားစုဓာတ်ပုံစာအုပ်","A curated visual archive."),
+  bookTemplate("memories","memories","Memories Book","အမှတ်တရစာအုပ်","Memories, milestones, and reflections."),
+  bookTemplate("travel","travel","Travel Book","ခရီးသွားစာအုပ်","Trips, destinations, and travel diaries."),
+  bookTemplate("recipe","recipe","Recipe Book","ဟင်းချက်နည်းစာအုပ်","Recipes and the stories around a table."),
+  bookTemplate("museum","museum","Museum Catalog","ပြတိုက်ကတ်တလောက်","Artifacts, provenance, and rights references."),
+  bookTemplate("achievement","achievement","Achievement Book","အောင်မြင်မှုစာအုပ်","Documented accomplishments and recognition."),
+  bookTemplate("memorial","memorial","Memorial Book","အောက်မေ့ဖွယ်စာအုပ်","Approved remembrance and life legacy content."),
+  bookTemplate("oral-history","oral-history","Oral History Book","နှုတ်ပြောသမိုင်းစာအုပ်","Reviewed interviews and transcript excerpts."),
+  bookTemplate("future-letters","future-letters","Future Letters Book","အနာဂတ်စာများစာအုပ်","Approved letters to future generations."),
+  bookTemplate("time-capsule","time-capsule","Time Capsule Book","အချိန်ဆေးတောင့်စာအုပ်","Snapshots, letters, and dreams."),
+  bookTemplate("annual-yearbook","annual-yearbook","Annual Yearbook","နှစ်စဉ်မှတ်တမ်းစာအုပ်","A year in review from recorded content."),
+  bookTemplate("custom","custom","Custom Family Book","စိတ်ကြိုက်မိသားစုစာအုပ်","A local book assembled from selected content."),
+];
+export const bookDefinitions: BookDefinition[]=[];
