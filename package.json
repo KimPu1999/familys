@@ -7,7 +7,7 @@
     "dev": "next dev",
     "dev:fresh": "node scripts/dev-fresh.mjs",
     "build": "next build && npm run pwa:generate",
-    "start": "next start",
+    "start": "node scripts/serve-static.mjs",
     "lint": "eslint .",
     "i18n:audit": "node scripts/audit-translations.mjs",
     "i18n:validate": "node scripts/audit-translations.mjs",

@@ -12,7 +12,7 @@ npx serve out
 
 The static export is written to `out/`. `next.config.ts` uses `output: "export"`, `images.unoptimized`, and trailing slashes. Do not use `next export`; `next build` creates the export with the installed Next.js version.
 
-For development, use `npm run dev`. Do not use `npm run start` for this release candidate: the app is a static export, so the production preview must serve the generated `out/` directory.
+For development, use `npm run dev` (or `npm run dev:fresh` after a cache failure). `npm start` serves the generated `out/` directory as a local static preview; it must be run after `npm run build`. Do not use `next start` directly for this release candidate because the app is a static export.
 
 ## Vercel
 
