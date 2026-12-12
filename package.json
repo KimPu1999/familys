@@ -5,6 +5,7 @@
   "engines": { "node": ">=22 <23", "npm": ">=10 <11" },
   "scripts": {
     "dev": "next dev",
+    "dev:fresh": "node scripts/dev-fresh.mjs",
     "build": "next build && npm run pwa:generate",
     "start": "next start",
     "lint": "eslint .",
@@ -44,6 +45,7 @@
     "preservation:audit": "node scripts/audit-preservation.mjs",
     "backup:validate": "node scripts/audit-preservation.mjs",
     "phase30:audit": "node scripts/audit-phase30.mjs",
+    "runtime:smoke": "node scripts/runtime-smoke.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",
