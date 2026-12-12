@@ -15,6 +15,10 @@ The site is configured for static export with `npm run build`. Replace the ficti
 
 Phase 21 provides a privacy-first audio heritage foundation at `/voices`. Published audio requires static `AudioAsset`, `VoiceStory`, rights, consent, and reviewed transcript records in `src/lib/data.ts`; no recordings are fabricated. The browser-local recorder requests microphone access only after user action and stores local audio in IndexedDB when the browser supports it. Run `npm run voices:validate` before adding approved records. Local recordings are not uploaded or published automatically.
 
+## Time capsules and future letters
+
+Phase 22 provides a privacy-first time-capsule foundation at `/time-capsule`. Published capsules require approved static records; local drafts and letters remain browser-local. Client-side opening dates are editorial guidance, not secure time locks. Run `npm run capsules:validate` before adding approved capsule data. Metadata JSON export does not include media blobs.
+
 To preview the production export locally:
 
 ```bash

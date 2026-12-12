@@ -24,6 +24,8 @@
     "memorial:audit": "node scripts/audit-memorial.mjs",
     "voices:validate": "node scripts/audit-voices.mjs",
     "voices:audit": "node scripts/audit-voices.mjs",
+    "capsules:validate": "node scripts/audit-capsules.mjs",
+    "capsules:audit": "node scripts/audit-capsules.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",

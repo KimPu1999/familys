@@ -1,4 +1,4 @@
-import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute, AudioAsset, AudioCategory, AudioTranscript, AudioChapter, VoiceStory, OralHistoryInterview, AudioCollection } from "./types";
+import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute, AudioAsset, AudioCategory, AudioTranscript, AudioChapter, VoiceStory, OralHistoryInterview, AudioCollection, FutureLetter, HistoricalSnapshot, FamilyGoal, GoalSnapshot, TimeCapsule, CapsuleCollection } from "./types";
 
 export const members: FamilyMember[] = [
   { id: "m1", slug:"maya-willow", name: "Maya Willow", role: "Family storyteller", generation: 1, generationId:"g1", bio: "Keeps the family calendar, recipes, and the best stories.", initials: "MW", accent: "#A3B18A", featured:true, published:true, occupation:"Story keeper", interests:["Recipes","Gardening"], quote:"There is always room for one more." },
@@ -101,3 +101,11 @@ export const audioChapters: AudioChapter[] = [];
 export const voiceStories: VoiceStory[] = [];
 export const oralHistoryInterviews: OralHistoryInterview[] = [];
 export const audioCollections: AudioCollection[] = [];
+
+// Phase 22 capsule content is empty until letters, snapshots and multimedia receive explicit approval.
+export const futureLetters: FutureLetter[] = [];
+export const historicalSnapshots: HistoricalSnapshot[] = [];
+export const familyGoals: FamilyGoal[] = [];
+export const goalSnapshots: GoalSnapshot[] = [];
+export const timeCapsules: TimeCapsule[] = [];
+export const capsuleCollections: CapsuleCollection[] = [];
