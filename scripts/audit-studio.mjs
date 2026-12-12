@@ -1,0 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+const root=process.cwd();const errors=[];const required=["studio/index.html","studio/studio.js","studio/studio.css","src/lib/studio.ts","scripts/studio-dev.mjs"];
+for(const file of required)if(!fs.existsSync(path.join(root,file)))errors.push(`Missing ${file}`);
+const html=fs.readFileSync(path.join(root,"studio/index.html"),"utf8"),js=fs.readFileSync(path.join(root,"studio/studio.js"),"utf8"),schema=fs.readFileSync(path.join(root,"src/lib/studio.ts"),"utf8");for(const token of ["localStorage","drafts","validation","approved-for-export","privateDataExcluded"]){if(!js.includes(token)&&!schema.includes(token))errors.push(`Missing Studio capability ${token}`)}if(!html.includes("noindex"))errors.push("Studio page must be explicitly local-only");if(fs.existsSync(path.join(root,"out","studio")))errors.push("Studio leaked into public export");
+const result={phase:28,name:"local-content-studio",status:errors.length?"FAIL":"PASS",checkedAt:new Date().toISOString(),errors,notes:["Studio is loopback-served from studio/ and is not part of Next.js public output.","Drafts and approval metadata remain browser-local.","Export is reference-only JSON and does not apply source files or deploy automatically."]};console.log(JSON.stringify(result,null,2));if(errors.length)process.exitCode=1;

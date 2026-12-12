@@ -103,6 +103,10 @@ npm run pwa:audit
 
 Phase 27 adds the browser-local Unified Workspace at `/workspace`, including favorites, bookmarks, collections, private notes, reading and media queues, recent references, tasks, Kanban, goals, saved-search references, offline shortcuts, and reference-only JSON backup/import. Run `npm run workspace:validate` or `npm run workspace:audit`; see `reports/phase-27/README.md` for implemented scope and remaining limitations.
 
+## Local Content Studio
+
+Phase 28 adds an isolated loopback-only Content Studio outside the public Next.js route tree. Start it with `npm run studio:dev`, validate it with `npm run studio:validate`, and use `npm run content:apply <package.json>` for a safe publication-package dry run. Studio drafts, media and approval metadata are not public website content; see `STUDIO-GUIDE.md` and `reports/phase-28/README.md`.
+
 ## Advanced search
 
 Phase 26 provides a shared published-content search engine at `/search`, with advanced filters, bilingual-aware normalization, approved aliases, safe excerpts, optional local history, saved search definitions, and an offline-eligible search scope. The existing header search uses the same compatibility layer. Run `npm run search:validate` or `npm run search:audit`; implementation status and remaining worker/index work are recorded in `reports/phase-26/README.md`.
