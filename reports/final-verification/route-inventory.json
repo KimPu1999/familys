@@ -1,10 +1,105 @@
 {
-  "generatedAt": "2026-12-11T14:51:43.688Z",
-  "routeCount": 91,
+  "generatedAt": "2026-12-12T06:11:52.126Z",
+  "routeCount": 281,
   "routes": [
     {
       "url": "/about",
       "source": "src/app/about/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/all",
+      "source": "src/app/achievements/all/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/annual",
+      "source": "src/app/achievements/annual/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/arts",
+      "source": "src/app/achievements/arts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/awards",
+      "source": "src/app/achievements/awards/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/book",
+      "source": "src/app/achievements/book/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/book/print",
+      "source": "src/app/achievements/book/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/business",
+      "source": "src/app/achievements/business/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/career",
+      "source": "src/app/achievements/career/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/certificates",
+      "source": "src/app/achievements/certificates/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/collections",
+      "source": "src/app/achievements/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/community",
+      "source": "src/app/achievements/community/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/education",
+      "source": "src/app/achievements/education/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/favorites",
+      "source": "src/app/achievements/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/hall-of-fame",
+      "source": "src/app/achievements/hall-of-fame/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements",
+      "source": "src/app/achievements/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/recognition",
+      "source": "src/app/achievements/recognition/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/sports",
+      "source": "src/app/achievements/sports/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/statistics",
+      "source": "src/app/achievements/statistics/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/achievements/timeline",
+      "source": "src/app/achievements/timeline/page.tsx",
       "generated": true
     },
     {
@@ -75,6 +170,186 @@
     {
       "url": "/adventures/wishlist",
       "source": "src/app/adventures/wishlist/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/achievements",
+      "source": "src/app/biographies/[slug]/achievements/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/book",
+      "source": "src/app/biographies/[slug]/book/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/career",
+      "source": "src/app/biographies/[slug]/career/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/childhood",
+      "source": "src/app/biographies/[slug]/childhood/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/education",
+      "source": "src/app/biographies/[slug]/education/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/family-life",
+      "source": "src/app/biographies/[slug]/family-life/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/life-lessons",
+      "source": "src/app/biographies/[slug]/life-lessons/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/milestones",
+      "source": "src/app/biographies/[slug]/milestones/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]",
+      "source": "src/app/biographies/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/photos",
+      "source": "src/app/biographies/[slug]/photos/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/print",
+      "source": "src/app/biographies/[slug]/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/quotes",
+      "source": "src/app/biographies/[slug]/quotes/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/stories",
+      "source": "src/app/biographies/[slug]/stories/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/[slug]/timeline",
+      "source": "src/app/biographies/[slug]/timeline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/collections",
+      "source": "src/app/biographies/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies/favorites",
+      "source": "src/app/biographies/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/biographies",
+      "source": "src/app/biographies/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/backup",
+      "source": "src/app/books/backup/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/collections",
+      "source": "src/app/books/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/cover-designer",
+      "source": "src/app/books/cover-designer/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/create",
+      "source": "src/app/books/create/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/drafts",
+      "source": "src/app/books/drafts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/editor",
+      "source": "src/app/books/editor/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/favorites",
+      "source": "src/app/books/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/layouts",
+      "source": "src/app/books/layouts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/library",
+      "source": "src/app/books/library/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/my-books",
+      "source": "src/app/books/my-books/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books",
+      "source": "src/app/books/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/photo-layouts",
+      "source": "src/app/books/photo-layouts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/preview",
+      "source": "src/app/books/preview/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/print",
+      "source": "src/app/books/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/print-studio",
+      "source": "src/app/books/print-studio/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/read",
+      "source": "src/app/books/read/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/settings",
+      "source": "src/app/books/settings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/templates",
+      "source": "src/app/books/templates/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/books/typography",
+      "source": "src/app/books/typography/page.tsx",
       "generated": true
     },
     {
@@ -208,6 +483,11 @@
       "generated": true
     },
     {
+      "url": "/install",
+      "source": "src/app/install/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/journal/bookmarks",
       "source": "src/app/journal/bookmarks/page.tsx",
       "generated": true
@@ -308,6 +588,76 @@
       "generated": true
     },
     {
+      "url": "/memorial/anniversaries",
+      "source": "src/app/memorial/anniversaries/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/book",
+      "source": "src/app/memorial/book/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/book/print",
+      "source": "src/app/memorial/book/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/candles",
+      "source": "src/app/memorial/candles/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/cards",
+      "source": "src/app/memorial/cards/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/collections",
+      "source": "src/app/memorial/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/favorites",
+      "source": "src/app/memorial/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/flowers",
+      "source": "src/app/memorial/flowers/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/garden",
+      "source": "src/app/memorial/garden/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/legacy",
+      "source": "src/app/memorial/legacy/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/messages",
+      "source": "src/app/memorial/messages/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial",
+      "source": "src/app/memorial/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/profiles",
+      "source": "src/app/memorial/profiles/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/memorial/tributes",
+      "source": "src/app/memorial/tributes/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/memories/[slug]",
       "source": "src/app/memories/[slug]/page.tsx",
       "generated": true
@@ -353,8 +703,173 @@
       "generated": true
     },
     {
+      "url": "/museum/about",
+      "source": "src/app/museum/about/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/archives",
+      "source": "src/app/museum/archives/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/artifacts/[slug]",
+      "source": "src/app/museum/artifacts/[slug]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/artifacts/[slug]/print",
+      "source": "src/app/museum/artifacts/[slug]/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/artifacts",
+      "source": "src/app/museum/artifacts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/catalog",
+      "source": "src/app/museum/catalog/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/catalog/print",
+      "source": "src/app/museum/catalog/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/collections",
+      "source": "src/app/museum/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/comparisons",
+      "source": "src/app/museum/comparisons/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/documents",
+      "source": "src/app/museum/documents/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/exhibitions",
+      "source": "src/app/museum/exhibitions/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/favorites",
+      "source": "src/app/museum/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/heirlooms",
+      "source": "src/app/museum/heirlooms/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/heritage",
+      "source": "src/app/museum/heritage/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/map",
+      "source": "src/app/museum/map/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum",
+      "source": "src/app/museum/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/photographs",
+      "source": "src/app/museum/photographs/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/search",
+      "source": "src/app/museum/search/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/museum/timeline",
+      "source": "src/app/museum/timeline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/books",
+      "source": "src/app/offline/books/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/downloads",
+      "source": "src/app/offline/downloads/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/family-tree",
+      "source": "src/app/offline/family-tree/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/gallery",
+      "source": "src/app/offline/gallery/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/library",
+      "source": "src/app/offline/library/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/memories",
+      "source": "src/app/offline/memories/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/network",
+      "source": "src/app/offline/network/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/packages",
+      "source": "src/app/offline/packages/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline",
+      "source": "src/app/offline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/storage",
+      "source": "src/app/offline/storage/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/updates",
+      "source": "src/app/offline/updates/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/voices",
+      "source": "src/app/offline/voices/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/offline/yearbooks",
+      "source": "src/app/offline/yearbooks/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/",
       "source": "src/app/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/preservation/[[...slug]]",
+      "source": "src/app/preservation/[[...slug]]/page.tsx",
       "generated": true
     },
     {
@@ -363,8 +878,48 @@
       "generated": true
     },
     {
+      "url": "/search/advanced",
+      "source": "src/app/search/advanced/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/search/collections",
+      "source": "src/app/search/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/search/help",
+      "source": "src/app/search/help/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/search/history",
+      "source": "src/app/search/history/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/search/offline",
+      "source": "src/app/search/offline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/search",
+      "source": "src/app/search/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/search/saved",
+      "source": "src/app/search/saved/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/settings/accessibility",
       "source": "src/app/settings/accessibility/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/settings/app",
+      "source": "src/app/settings/app/page.tsx",
       "generated": true
     },
     {
@@ -393,6 +948,11 @@
       "generated": true
     },
     {
+      "url": "/settings/offline",
+      "source": "src/app/settings/offline/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/settings",
       "source": "src/app/settings/page.tsx",
       "generated": true
@@ -408,8 +968,198 @@
       "generated": true
     },
     {
+      "url": "/settings/search",
+      "source": "src/app/settings/search/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/settings/typography",
       "source": "src/app/settings/typography/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/all",
+      "source": "src/app/time-capsule/all/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/backup",
+      "source": "src/app/time-capsule/backup/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/book",
+      "source": "src/app/time-capsule/book/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/book/print",
+      "source": "src/app/time-capsule/book/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/calendar",
+      "source": "src/app/time-capsule/calendar/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/collections",
+      "source": "src/app/time-capsule/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/create",
+      "source": "src/app/time-capsule/create/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/drafts",
+      "source": "src/app/time-capsule/drafts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/favorites",
+      "source": "src/app/time-capsule/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/goals",
+      "source": "src/app/time-capsule/goals/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/letters",
+      "source": "src/app/time-capsule/letters/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/local",
+      "source": "src/app/time-capsule/local/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/messages",
+      "source": "src/app/time-capsule/messages/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule",
+      "source": "src/app/time-capsule/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/photos",
+      "source": "src/app/time-capsule/photos/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/settings",
+      "source": "src/app/time-capsule/settings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/snapshots",
+      "source": "src/app/time-capsule/snapshots/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/videos",
+      "source": "src/app/time-capsule/videos/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/time-capsule/voices",
+      "source": "src/app/time-capsule/voices/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/collections",
+      "source": "src/app/voices/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/continue",
+      "source": "src/app/voices/continue/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/favorites",
+      "source": "src/app/voices/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/history",
+      "source": "src/app/voices/history/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/interview-guide",
+      "source": "src/app/voices/interview-guide/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/interviews",
+      "source": "src/app/voices/interviews/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/library",
+      "source": "src/app/voices/library/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/oral-history",
+      "source": "src/app/voices/oral-history/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices",
+      "source": "src/app/voices/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/playlists",
+      "source": "src/app/voices/playlists/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/preservation",
+      "source": "src/app/voices/preservation/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/recorder",
+      "source": "src/app/voices/recorder/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/recordings",
+      "source": "src/app/voices/recordings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/settings",
+      "source": "src/app/voices/settings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/stories",
+      "source": "src/app/voices/stories/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/voices/wisdom",
+      "source": "src/app/voices/wisdom/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/backup",
+      "source": "src/app/workspace/backup/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/board",
+      "source": "src/app/workspace/board/page.tsx",
       "generated": true
     },
     {
@@ -418,8 +1168,33 @@
       "generated": true
     },
     {
+      "url": "/workspace/calendar",
+      "source": "src/app/workspace/calendar/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/workspace/collections",
       "source": "src/app/workspace/collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/continue-listening",
+      "source": "src/app/workspace/continue-listening/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/continue-reading",
+      "source": "src/app/workspace/continue-reading/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/customize",
+      "source": "src/app/workspace/customize/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/drafts",
+      "source": "src/app/workspace/drafts/page.tsx",
       "generated": true
     },
     {
@@ -428,8 +1203,33 @@
       "generated": true
     },
     {
+      "url": "/workspace/goals",
+      "source": "src/app/workspace/goals/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/listen-later",
+      "source": "src/app/workspace/listen-later/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/notes/editor",
+      "source": "src/app/workspace/notes/editor/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/workspace/notes",
       "source": "src/app/workspace/notes/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/offline",
+      "source": "src/app/workspace/offline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/overview",
+      "source": "src/app/workspace/overview/page.tsx",
       "generated": true
     },
     {
@@ -453,8 +1253,158 @@
       "generated": true
     },
     {
+      "url": "/workspace/reminders",
+      "source": "src/app/workspace/reminders/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/saved-searches",
+      "source": "src/app/workspace/saved-searches/page.tsx",
+      "generated": true
+    },
+    {
       "url": "/workspace/settings",
       "source": "src/app/workspace/settings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/smart-collections",
+      "source": "src/app/workspace/smart-collections/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/tasks",
+      "source": "src/app/workspace/tasks/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/workspace/watch-later",
+      "source": "src/app/workspace/watch-later/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/achievements",
+      "source": "src/app/yearbook/[year]/achievements/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/birthdays",
+      "source": "src/app/yearbook/[year]/birthdays/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/events",
+      "source": "src/app/yearbook/[year]/events/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/goals",
+      "source": "src/app/yearbook/[year]/goals/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/highlights",
+      "source": "src/app/yearbook/[year]/highlights/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/memories",
+      "source": "src/app/yearbook/[year]/memories/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/month/[month]",
+      "source": "src/app/yearbook/[year]/month/[month]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]",
+      "source": "src/app/yearbook/[year]/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/photos",
+      "source": "src/app/yearbook/[year]/photos/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/slideshow",
+      "source": "src/app/yearbook/[year]/slideshow/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/statistics",
+      "source": "src/app/yearbook/[year]/statistics/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/timeline",
+      "source": "src/app/yearbook/[year]/timeline/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/travel",
+      "source": "src/app/yearbook/[year]/travel/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/[year]/voices",
+      "source": "src/app/yearbook/[year]/voices/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/archive",
+      "source": "src/app/yearbook/archive/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/builder",
+      "source": "src/app/yearbook/builder/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/compare",
+      "source": "src/app/yearbook/compare/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/drafts",
+      "source": "src/app/yearbook/drafts/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/favorites",
+      "source": "src/app/yearbook/favorites/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/my-yearbooks",
+      "source": "src/app/yearbook/my-yearbooks/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook",
+      "source": "src/app/yearbook/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/preview",
+      "source": "src/app/yearbook/preview/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/print",
+      "source": "src/app/yearbook/print/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/settings",
+      "source": "src/app/yearbook/settings/page.tsx",
+      "generated": true
+    },
+    {
+      "url": "/yearbook/snapshots",
+      "source": "src/app/yearbook/snapshots/page.tsx",
       "generated": true
     }
   ],

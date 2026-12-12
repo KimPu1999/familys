@@ -1,0 +1,21 @@
+{
+  "phase": 30,
+  "status": "PARTIAL",
+  "localReadiness": "GO_WITH_LIMITATIONS",
+  "previewReadiness": "CONDITIONAL_GO",
+  "productionReadiness": "NO_GO",
+  "finalVerifiedRelease": "NO_GO",
+  "commands": {
+    "typescript": "PASS",
+    "eslint": "PASS",
+    "verifyProduction": "PASS",
+    "routeInventory": "PASS",
+    "linkAudit": "PASS (22/22 structural links)",
+    "npmAudit": "NOT_TESTED (registry DNS ENOTFOUND)",
+    "browserE2E": "NOT_TESTED (browser connector unavailable)",
+    "deployment": "NOT_TESTED (no authorized credentials)"
+  },
+  "build": { "staticRoutes": 472, "pwaResources": 1272, "outputFiles": 1276, "outputBytes": 17222415, "javascriptBytes": 1512911, "studioInPublicOutput": false },
+  "fixedBugs": ["BUG-30-001", "BUG-30-002"],
+  "openBlockers": ["BUG-30-003", "BUG-30-004", "BUG-30-005"]
+}

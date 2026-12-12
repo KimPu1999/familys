@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:17:54.165Z",
+  "generatedAt": "2026-12-12T06:10:54.347Z",
   "status": "PASS",
   "findings": [
     {
@@ -13,7 +13,7 @@
     {
       "name": "achievement route coverage",
       "pass": true,
-      "detail": "20 route files"
+      "detail": "21 route files"
     },
     {
       "name": "empty authorized dataset handled",

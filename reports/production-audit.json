@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T03:45:25.198Z",
+  "generatedAt": "2026-12-12T06:11:50.802Z",
   "findings": [
     {
       "name": "static export exists",
       "pass": true,
-      "detail": "Found 209 generated HTML files."
+      "detail": "Found 472 generated HTML files."
     },
     {
       "name": "no unsafe HTML renderer",

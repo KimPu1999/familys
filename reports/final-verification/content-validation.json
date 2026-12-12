@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:20:18.939Z",
+  "generatedAt": "2026-12-12T06:10:53.435Z",
   "findings": [
     {
       "name": "canonical family validator exists",
@@ -16,7 +16,7 @@
       "name": "cross-model slug review",
       "pass": true,
       "reviewRequired": true,
-      "detail": "Cross-model slug reuse requires review: garden-lanterns"
+      "detail": "Cross-model slug reuse requires review: garden-lanterns, maya-willow, eli-willow, nora-willow, theo-willow"
     },
     {
       "name": "sample content labeling",
