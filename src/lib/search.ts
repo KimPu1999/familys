@@ -1,4 +1,5 @@
 import { members, albums, memories, events, adventures, journal, history, galleryMedia, recipes, traditions, libraryCollections, biographies, museumArtifacts } from "./data";
+import { publishedVoiceStories } from "./voices";
 export type SearchResult = { id:string; title:string; description:string; href:string; category:string; keywords?:string };
 export const searchIndex: SearchResult[] = [
   { id:"page-family", title:"Family members", description:"Meet the people who make this family what it is.", href:"/family", category:"Page", keywords:"people roots" },
@@ -17,5 +18,6 @@ export const searchIndex: SearchResult[] = [
   ...traditions.filter(t=>t.published!==false).map(t=>({id:t.id,title:t.title,description:t.description,href:`/journal/traditions/${t.slug}`,category:"Tradition",keywords:[t.season,t.category||""].join(" ")})),
   ...libraryCollections.filter(c=>c.published!==false).map(c=>({id:c.id,title:c.title,description:c.description,href:"/journal/library",category:"Library",keywords:"heritage collection"})),
   ...galleryMedia.filter(media=>media.published!==false).map(media=>({id:media.id,title:media.title,description:media.description,href:`/gallery/${media.mediaType}s/${media.slug}`,category:media.mediaType,keywords:media.tags.join(" ")})),
+  ...publishedVoiceStories.map(story=>({id:story.id,title:story.localizedTitle.en,description:story.localizedExcerpt.en,href:`/voices/stories/${story.slug}`,category:"Voice story",keywords:[story.localizedTitle.mm||"",story.originalLanguage,...(story.tagIds||[])].join(" ")})),
 ];
 export function searchContent(query:string){ const normalized=query.normalize("NFC").trim().toLocaleLowerCase(); if(!normalized)return []; return searchIndex.filter(item=>[item.title,item.description,item.category,item.keywords||""].join(" ").normalize("NFC").toLocaleLowerCase().includes(normalized)).sort((a,b)=>Number(b.title.toLocaleLowerCase().startsWith(normalized))-Number(a.title.toLocaleLowerCase().startsWith(normalized))); }

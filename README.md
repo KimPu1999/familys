@@ -11,6 +11,10 @@ npm run dev
 
 The site is configured for static export with `npm run build`. Replace the fictional sample content in `src/lib/data.ts` and branding in `src/lib/config.ts`.
 
+## Voice stories and oral history
+
+Phase 21 provides a privacy-first audio heritage foundation at `/voices`. Published audio requires static `AudioAsset`, `VoiceStory`, rights, consent, and reviewed transcript records in `src/lib/data.ts`; no recordings are fabricated. The browser-local recorder requests microphone access only after user action and stores local audio in IndexedDB when the browser supports it. Run `npm run voices:validate` before adding approved records. Local recordings are not uploaded or published automatically.
+
 To preview the production export locally:
 
 ```bash

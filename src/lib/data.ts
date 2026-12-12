@@ -1,4 +1,4 @@
-import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute } from "./types";
+import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute, AudioAsset, AudioCategory, AudioTranscript, AudioChapter, VoiceStory, OralHistoryInterview, AudioCollection } from "./types";
 
 export const members: FamilyMember[] = [
   { id: "m1", slug:"maya-willow", name: "Maya Willow", role: "Family storyteller", generation: 1, generationId:"g1", bio: "Keeps the family calendar, recipes, and the best stories.", initials: "MW", accent: "#A3B18A", featured:true, published:true, occupation:"Story keeper", interests:["Recipes","Gardening"], quote:"There is always room for one more." },
@@ -87,3 +87,17 @@ export const memorialFlowerTemplates: MemorialFlowerTemplate[] = [
   { id:"lavender", localizedName:{en:"Lavender",mm:"လာဗင်ဒါပန်းများ"}, tone:"bg-[#D9D0E5]", symbol:"✾", enabled:true },
   { id:"botanical", localizedName:{en:"Simple botanicals",mm:"ရိုးရှင်းသော အပင်ပန်းများ"}, tone:"bg-[#C8D5BE]", symbol:"❧", enabled:true },
 ];
+
+// Phase 21 audio records intentionally remain empty until authorized recordings, rights and reviewed transcripts exist.
+export const audioAssets: AudioAsset[] = [];
+export const audioCategories: AudioCategory[] = [
+  {id:"life-stories",localizedName:{en:"Life stories",mm:"ဘဝဇာတ်လမ်းများ"},localizedDescription:{en:"Recorded experiences across generations.",mm:"မျိုးဆက်များအကြား မှတ်တမ်းတင်ထားသော အတွေ့အကြုံများ။"},order:1,enabled:true},
+  {id:"oral-history",localizedName:{en:"Oral history",mm:"နှုတ်ပြောသမိုင်း"},localizedDescription:{en:"Family recollections and historical memory.",mm:"မိသားစုအမှတ်ရမှုနှင့် သမိုင်းမှတ်ဉာဏ်။"},order:2,enabled:true},
+  {id:"wisdom",localizedName:{en:"Words of wisdom",mm:"ဉာဏ်ပညာစကားများ"},localizedDescription:{en:"Lessons offered for future generations.",mm:"အနာဂတ်မျိုးဆက်များအတွက် ပေးအပ်သော သင်ခန်းစာများ။"},order:3,enabled:true},
+  {id:"interviews",localizedName:{en:"Historical interviews",mm:"သမိုင်းအင်တာဗျူးများ"},localizedDescription:{en:"Approved interviews with clear source context.",mm:"ရင်းမြစ်အကြောင်းအရာ ရှင်းလင်းသော အတည်ပြုအင်တာဗျူးများ။"},order:4,enabled:true},
+];
+export const audioTranscripts: AudioTranscript[] = [];
+export const audioChapters: AudioChapter[] = [];
+export const voiceStories: VoiceStory[] = [];
+export const oralHistoryInterviews: OralHistoryInterview[] = [];
+export const audioCollections: AudioCollection[] = [];
