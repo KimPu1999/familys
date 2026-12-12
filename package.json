@@ -28,6 +28,8 @@
     "capsules:audit": "node scripts/audit-capsules.mjs",
     "books:validate": "node scripts/audit-books.mjs",
     "books:audit": "node scripts/audit-books.mjs",
+    "yearbook:validate": "node scripts/audit-yearbook.mjs",
+    "yearbook:audit": "node scripts/audit-yearbook.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",
