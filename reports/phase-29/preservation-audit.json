@@ -1,0 +1,30 @@
+{
+  "phase": 29,
+  "status": "PARTIAL",
+  "decision": "NO-GO for complete production disaster recovery; GO for preservation foundation review",
+  "implemented": [
+    "typed adapter registry",
+    "actual inventory and coverage reporting",
+    "manifest v1 and safe path validation",
+    "SHA-256 Web Crypto digest generation",
+    "AES-256-GCM/PBKDF2-HMAC-SHA-256 envelope foundation",
+    "genealogy JSON/SVG/GEDCOM exports",
+    "non-destructive restore preview",
+    "public preservation routes",
+    "public build isolation from Studio"
+  ],
+  "notTested": [
+    "browser encrypted round-trip",
+    "tamper and wrong-password browser fixtures",
+    "ZIP streaming and large media archive",
+    "IndexedDB archive catalog",
+    "full restore drill",
+    "Phase 01-28 browser regression"
+  ],
+  "limitations": [
+    "original media bytes are unavailable unless explicitly selected by the user",
+    "cross-origin Studio data requires explicit export",
+    "structured JSON export is not a multimedia ZIP archive",
+    "source restoration remains dry-run/preview only"
+  ]
+}

@@ -1,1 +1,3 @@
-import { SettingsSection } from "@/components/settings-sections"; export const metadata={title:"Backup settings"}; export default function Page(){return <SettingsSection section="backup"/>}
+import { PreservationCenter } from "@/components/preservation";
+export const metadata = { title: "Backup settings" };
+export default function Page() { return <PreservationCenter />; }

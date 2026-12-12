@@ -41,6 +41,8 @@
     "studio:validate": "node scripts/audit-studio.mjs",
     "studio:audit": "node scripts/audit-studio.mjs",
     "content:apply": "node scripts/content-apply.mjs",
+    "preservation:audit": "node scripts/audit-preservation.mjs",
+    "backup:validate": "node scripts/audit-preservation.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",

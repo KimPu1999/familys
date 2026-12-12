@@ -107,6 +107,10 @@ Phase 27 adds the browser-local Unified Workspace at `/workspace`, including fav
 
 Phase 28 adds an isolated loopback-only Content Studio outside the public Next.js route tree. Start it with `npm run studio:dev`, validate it with `npm run studio:validate`, and use `npm run content:apply <package.json>` for a safe publication-package dry run. Studio drafts, media and approval metadata are not public website content; see `STUDIO-GUIDE.md` and `reports/phase-28/README.md`.
 
+## Digital preservation
+
+Phase 29 adds `/preservation` with a typed backup adapter registry, actual canonical/current-origin inventory, structured manifest export, SHA-256 integrity entries, optional Web Crypto encryption, genealogy JSON/SVG/GEDCOM exports, and non-destructive restore preview. Read [BACKUP-GUIDE.md](./BACKUP-GUIDE.md), [RESTORE-GUIDE.md](./RESTORE-GUIDE.md), and the [Phase 29 report](./reports/phase-29/README.md) for supported scopes and limitations.
+
 ## Advanced search
 
 Phase 26 provides a shared published-content search engine at `/search`, with advanced filters, bilingual-aware normalization, approved aliases, safe excerpts, optional local history, saved search definitions, and an offline-eligible search scope. The existing header search uses the same compatibility layer. Run `npm run search:validate` or `npm run search:audit`; implementation status and remaining worker/index work are recorded in `reports/phase-26/README.md`.
