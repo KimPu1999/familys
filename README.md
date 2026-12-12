@@ -11,6 +11,15 @@ npm run dev
 
 The site is configured for static export with `npm run build`. Replace the fictional sample content in `src/lib/data.ts` and branding in `src/lib/config.ts`.
 
+To preview the production export locally:
+
+```bash
+npm run build
+npx serve out
+```
+
+Use `npm run dev` for development. Because this project uses `output: "export"`, do not use `npm start` to preview the exported site.
+
 Family content is public static content when deployed. LocalStorage stores only non-sensitive display preferences; it is not a security boundary. Keep private information and photographs out of the repository unless hosting-level access controls are in place.
 
 ## Localization

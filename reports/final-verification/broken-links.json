@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-12-11T14:21:04.111Z",
-  "linkCount": 21,
+  "generatedAt": "2026-12-12T03:45:24.798Z",
+  "linkCount": 22,
   "findings": [
+    {
+      "name": "internal link /biographies",
+      "pass": true,
+      "detail": "src/app/biographies/favorites/page.tsx"
+    },
     {
       "name": "internal link /",
       "pass": true,

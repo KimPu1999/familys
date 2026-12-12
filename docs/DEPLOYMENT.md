@@ -7,10 +7,12 @@ Use Node 22 and npm 10 (`.nvmrc` and `.node-version` are committed):
 ```bash
 npm ci
 npm run verify:production
-npm run start
+npx serve out
 ```
 
 The static export is written to `out/`. `next.config.ts` uses `output: "export"`, `images.unoptimized`, and trailing slashes. Do not use `next export`; `next build` creates the export with the installed Next.js version.
+
+For development, use `npm run dev`. Do not use `npm run start` for this release candidate: the app is a static export, so the production preview must serve the generated `out/` directory.
 
 ## Vercel
 
