@@ -85,3 +85,16 @@ npm run verify:production
 ```
 
 Deployment instructions are in `docs/DEPLOYMENT.md`; content approval and privacy rules are in `docs/CONTENT-GUIDE.md` and `docs/PRIVACY.md`; backup and rollback procedures are in `docs/BACKUP.md` and `docs/ROLLBACK.md`. The current release candidate is intentionally privacy-first and remains deployment NO-GO until real Vercel protection, domain/HTTPS, dependency audit, browser verification, and human family-content approval are completed.
+
+## Progressive Web App / Offline
+
+Phase 25 adds the static PWA foundation: `/install`, `/offline`, `/offline/downloads`, `/offline/library`, `/offline/storage`, `/offline/network`, `/settings/offline`, and `/settings/app`. The web manifest, branded icons, version metadata, and one scoped service worker are emitted with the static export. Offline downloads are explicit and limited to approved public package resources; LocalStorage/IndexedDB drafts, recordings, capsules, manuscripts, and yearbook drafts remain outside public worker caches.
+
+Run the PWA checks with:
+
+```bash
+npm run pwa:validate
+npm run pwa:audit
+```
+
+`npm run build` generates `out/precache-manifest.json` after inspecting the actual export. Physical-device installation, production HTTPS control, browser offline E2E, and Vercel deployment still require separate verification; see `reports/phase-25/README.md`.

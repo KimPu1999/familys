@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Our Family",
+  "short_name": "Our Family",
+  "description": "A quiet digital home for family stories, shared memories, and traditions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#344E41",
+  "icons": [
+    {"src":"/icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/icons/icon-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"/icons/icon-maskable-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},
+    {"src":"/icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Family Tree","short_name":"Tree","url":"/family-tree/","icons":[{"src":"/icons/icon-192.png","sizes":"192x192"}]},
+    {"name":"Gallery","short_name":"Gallery","url":"/gallery/","icons":[{"src":"/icons/icon-192.png","sizes":"192x192"}]},
+    {"name":"Memories","short_name":"Memories","url":"/memories/","icons":[{"src":"/icons/icon-192.png","sizes":"192x192"}]},
+    {"name":"Digital Books","short_name":"Books","url":"/books/","icons":[{"src":"/icons/icon-192.png","sizes":"192x192"}]},
+    {"name":"Offline Library","short_name":"Offline","url":"/offline/library/","icons":[{"src":"/icons/icon-192.png","sizes":"192x192"}]}
+  ],
+  "lang": "en-US",
+  "dir": "ltr"
+}
