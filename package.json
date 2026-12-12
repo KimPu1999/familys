@@ -33,6 +33,8 @@
     "pwa:generate": "node scripts/generate-pwa.mjs",
     "pwa:validate": "node scripts/audit-pwa.mjs",
     "pwa:audit": "node scripts/audit-pwa.mjs",
+    "search:validate": "node scripts/audit-search.mjs",
+    "search:audit": "node scripts/audit-search.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",

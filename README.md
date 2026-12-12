@@ -98,3 +98,7 @@ npm run pwa:audit
 ```
 
 `npm run build` generates `out/precache-manifest.json` after inspecting the actual export. Physical-device installation, production HTTPS control, browser offline E2E, and Vercel deployment still require separate verification; see `reports/phase-25/README.md`.
+
+## Advanced search
+
+Phase 26 provides a shared published-content search engine at `/search`, with advanced filters, bilingual-aware normalization, approved aliases, safe excerpts, optional local history, saved search definitions, and an offline-eligible search scope. The existing header search uses the same compatibility layer. Run `npm run search:validate` or `npm run search:audit`; implementation status and remaining worker/index work are recorded in `reports/phase-26/README.md`.
