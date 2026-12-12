@@ -1,4 +1,4 @@
-import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord } from "./types";
+import type { Achievement, AchievementCategory, AchievementCollection, CareerRecord, EducationRecord, Family, FamilyEvent, FamilyMember, FamilyMemory, GalleryAlbum, GalleryImage, JournalEntry, FamilyAdventure, FamilyTradition, FamilyHistoryEntry, FamilyValue, FamilyQuote, GalleryMedia, GalleryCategory, MemoryCategory, FamilyMilestone, ScrapbookChapter, EventCategory, TravelCategory, FamilyTrip, TravelDestination, TravelDiaryEntry, FamilyRecipe, LibraryCollection, ArtifactConditionRecord, HistoricalDocument, HistoricalPlace, HistoricalSourceReference, ImageComparisonRecord, MuseumArtifact, MuseumCollection, MuseumExhibition, ProvenanceRecord, RightsRecord, MemorialAnniversary, MemorialCollection, MemorialFlowerTemplate, MemorialProfile, MemorialTribute } from "./types";
 
 export const members: FamilyMember[] = [
   { id: "m1", slug:"maya-willow", name: "Maya Willow", role: "Family storyteller", generation: 1, generationId:"g1", bio: "Keeps the family calendar, recipes, and the best stories.", initials: "MW", accent: "#A3B18A", featured:true, published:true, occupation:"Story keeper", interests:["Recipes","Gardening"], quote:"There is always room for one more." },
@@ -74,3 +74,16 @@ export const museumCollections: MuseumCollection[] = [];
 export const museumExhibitions: MuseumExhibition[] = [];
 export const imageComparisons: ImageComparisonRecord[] = [];
 export const quotes: FamilyQuote[] = [{id:"q1",quote:"The ordinary days are the ones we will miss most.",dedication:"A note found beside the kitchen window",enabled:true}];
+
+// Phase 20 memorial records remain empty until a family explicitly approves a deceased member for publication.
+// The models and routes are production-ready without inventing sensitive family history.
+export const memorialProfiles: MemorialProfile[] = [];
+export const memorialTributes: MemorialTribute[] = [];
+export const memorialAnniversaries: MemorialAnniversary[] = [];
+export const memorialCollections: MemorialCollection[] = [];
+export const memorialFlowerTemplates: MemorialFlowerTemplate[] = [
+  { id:"white-flowers", localizedName:{en:"White flowers",mm:"အဖြူရောင်ပန်းများ"}, tone:"bg-[#F4F1E8]", symbol:"✿", enabled:true },
+  { id:"soft-roses", localizedName:{en:"Soft roses",mm:"နူးညံ့သော နှင်းဆီများ"}, tone:"bg-[#E8C8C5]", symbol:"❀", enabled:true },
+  { id:"lavender", localizedName:{en:"Lavender",mm:"လာဗင်ဒါပန်းများ"}, tone:"bg-[#D9D0E5]", symbol:"✾", enabled:true },
+  { id:"botanical", localizedName:{en:"Simple botanicals",mm:"ရိုးရှင်းသော အပင်ပန်းများ"}, tone:"bg-[#C8D5BE]", symbol:"❧", enabled:true },
+];

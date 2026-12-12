@@ -20,6 +20,8 @@
     "audit:biographies": "node scripts/audit-biographies.mjs",
     "audit:museum": "node scripts/audit-museum.mjs",
     "audit:achievements": "node scripts/audit-achievements.mjs",
+    "memorial:validate": "node scripts/audit-memorial.mjs",
+    "memorial:audit": "node scripts/audit-memorial.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",
