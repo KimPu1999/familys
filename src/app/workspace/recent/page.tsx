@@ -1,2 +1,2 @@
-import { WorkspacePage } from "@/components/dashboard";
-export default function WorkspaceRecent() { return <WorkspacePage section="recent"/>; }
+import { WorkspaceOrganizer } from "@/components/workspace";
+export default function WorkspaceRecent() { return <WorkspaceOrganizer section="recent"/>; }

@@ -99,6 +99,10 @@ npm run pwa:audit
 
 `npm run build` generates `out/precache-manifest.json` after inspecting the actual export. Physical-device installation, production HTTPS control, browser offline E2E, and Vercel deployment still require separate verification; see `reports/phase-25/README.md`.
 
+## Personal organizer
+
+Phase 27 adds the browser-local Unified Workspace at `/workspace`, including favorites, bookmarks, collections, private notes, reading and media queues, recent references, tasks, Kanban, goals, saved-search references, offline shortcuts, and reference-only JSON backup/import. Run `npm run workspace:validate` or `npm run workspace:audit`; see `reports/phase-27/README.md` for implemented scope and remaining limitations.
+
 ## Advanced search
 
 Phase 26 provides a shared published-content search engine at `/search`, with advanced filters, bilingual-aware normalization, approved aliases, safe excerpts, optional local history, saved search definitions, and an offline-eligible search scope. The existing header search uses the same compatibility layer. Run `npm run search:validate` or `npm run search:audit`; implementation status and remaining worker/index work are recorded in `reports/phase-26/README.md`.

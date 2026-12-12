@@ -1,2 +1,2 @@
-import { WorkspacePage } from "@/components/dashboard";
-export default function WorkspaceRoute() { return <WorkspacePage/>; }
+import { WorkspaceOrganizer } from "@/components/workspace";
+export default function WorkspaceRoute() { return <WorkspaceOrganizer/>; }

@@ -1,2 +1,2 @@
-import { WorkspacePage } from "@/components/dashboard";
-export default function WorkspaceQuickLinks() { return <WorkspacePage section="quick-links"/>; }
+import { WorkspaceOrganizer } from "@/components/workspace";
+export default function WorkspaceQuickLinks() { return <WorkspaceOrganizer section="quick-links"/>; }

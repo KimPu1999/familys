@@ -1,2 +1,2 @@
-import { WorkspacePage } from "@/components/dashboard";
-export default function WorkspaceSettings() { return <WorkspacePage section="settings"/>; }
+import { WorkspaceOrganizer } from "@/components/workspace";
+export default function WorkspaceSettings() { return <WorkspaceOrganizer section="settings"/>; }

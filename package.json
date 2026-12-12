@@ -35,6 +35,8 @@
     "pwa:audit": "node scripts/audit-pwa.mjs",
     "search:validate": "node scripts/audit-search.mjs",
     "search:audit": "node scripts/audit-search.mjs",
+    "workspace:validate": "node scripts/audit-workspace.mjs",
+    "workspace:audit": "node scripts/audit-workspace.mjs",
     "audit:links": "node scripts/audit-links.mjs",
     "audit:privacy": "node scripts/audit-privacy.mjs",
     "audit:performance": "node scripts/audit-performance.mjs",
